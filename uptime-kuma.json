@@ -1,0 +1,36 @@
+{
+  "tool": "Uptime Kuma",
+  "version": "2.5.13",
+  "license": "MIT",
+  "role": "conditional_specialist",
+  "repo": "MohammedNafea/gpu-unlock",
+  "registered_at": "2026-12-12",
+  "installed_locally_isolated": true,
+  "isolated_test": "UI 200 on 127.0.0.1 only; 2 successful heartbeats to synthetic local target; server stopped after test",
+  "production": {
+    "deployed": false,
+    "requires": [
+      "host outside monitored failure domain",
+      "checkUpdate=false before first run",
+      "admin + 2FA before any exposure",
+      "owner-chosen alert channel",
+      "external dead-man switch"
+    ]
+  },
+  "gates": {
+    "secrets_in_repo": false,
+    "db_in_repo": false,
+    "disable_auth": false,
+    "docker_sock": false,
+    "min_interval_seconds": 60,
+    "get_only": true,
+    "auth_headers": false,
+    "status_page_private_default": true,
+    "king_scan_rules": "UK-001..UK-012"
+  },
+  "does_not_replace": [
+    "scripts/monitor-live-check.mjs",
+    "Cloudflare Advisors",
+    "Supabase Advisors"
+  ]
+}
